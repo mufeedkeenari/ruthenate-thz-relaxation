@@ -36,3 +36,9 @@ The script verifies the ZIP checksum and runs offline from that file. It writes 
 ## Source and credit
 
 The data, numerical figure exports, and original analysis are by Rishi Bhandia, Tim Priessnitz, Jiahao Liang, Ksenia S. Rabinovich, Ralph Romero III, Kota Katsumi, Thi Thu Huong Tran, Georg Christiani, Gennady Logvenov, Bernhard Keimer, and N. P. Armitage. The authors' deposit is CC BY 4.0. This repository adapts their MATLAB analysis into Python, adds a comparison of the two phase alignments, and draws a new figure using the original source values and replayed fits. [Paper](https://doi.org/10.1103/jbt9-4d85) · [Data and original code](https://doi.org/10.5281/zenodo.13255790) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+Bhandia et al.'s measurements, figure values, and deposited MATLAB code retain their CC BY 4.0 license. The credited Python adaptation in `spectroscopy.py` is also available under CC BY 4.0.
