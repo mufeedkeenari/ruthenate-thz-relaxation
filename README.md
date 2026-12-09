@@ -1,10 +1,10 @@
 # Terahertz relaxation in calcium ruthenate
 
-What changes when a metallic Ca₂RuO₄ film becomes ferromagnetic near 10 K? I wanted to see how the answer emerges from the measured waveforms. This Python study replays the deposited MATLAB analysis of a strained calcium ruthenate film, from time-domain traces and four-probe transport to two different relaxation rates.
+A strained Ca₂RuO₄ film becomes ferromagnetic near 10 K. Cooling it through that transition narrows the Drude peak. Does the excited film also give up energy more slowly? I followed the authors’ MATLAB analysis from the terahertz waveforms to the momentum relaxation rate, then compared it with the energy relaxation rate from their pump–probe data.
 
 ![DC resistivity, narrow Drude momentum relaxation, and pump–probe energy relaxation near 10 K](docs/relaxation.png)
 
-## What the replay shows
+## Momentum and energy relaxation below 10 K
 
 From 8 K to 5 K, the fitted narrow Drude rate falls from **0.324 to 0.231 THz**. The pump–probe rate goes from **0.071 to 0.068 THz**, within the uncertainty shown in the published fits. The plot zooms in on the transition. The analysis includes all the deposited fit temperatures.
 
